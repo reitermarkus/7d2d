@@ -4,6 +4,6 @@ name: CI
 
 jobs:
   ci:
-    uses: reitermarkus/.github/.github/workflows/docker-build-push.yml@b51c8a3fd74e83d51e8e254f374faa6845319a6a # main
+    uses: reitermarkus/.github/.github/workflows/docker-build-push.yml@8af2953d52e4cd351c7e1790fdee374fb31bb96a # main
     with:
       platforms: linux/amd64
